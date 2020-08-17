@@ -10,7 +10,7 @@ TODO
 
 ### Create Opportunity Page
 
-TODO
+TODO - Create a Volunteer Opportunity that describes the tasks (time, date donation or financial based) including any sign-up requirements.
 
 ### Interested Volunteers for $Opporunity
 
@@ -29,3 +29,9 @@ TODO
 ### User Profile Edit
 
 TODO
+
+# Manage and Report
+
+### Reporting 
+
+
