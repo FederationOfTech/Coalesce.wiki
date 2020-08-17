@@ -2,7 +2,7 @@
 
 ### Search Opportunities
 
-TODO
+TODO - Find a Task based on time or location in order to volunteer
 
 ### Opportunity Detail Page
 
