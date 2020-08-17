@@ -3,11 +3,11 @@
 * Username
 * Email
 * Full Name
-* Photo
+* Photo or avatar
 
 ## Volunteer
 
-* Opportunities interested in
+* Opportunities interested in through skills password
 
 ## Organizer
 
