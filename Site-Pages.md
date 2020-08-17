@@ -40,9 +40,13 @@ TODO - Update the user profile so any changes (email or address) can be communic
 
 # Manage and Reporting by NGO
 
+### Match Volunteer with an Opportunity
+TODO
+
 ### Create Opportunity Page
 
-TODO - Create a Volunteer Opportunity that describes the tasks (time, date donation or financial based) including any sign-up requirements. Mark the Tasks Public, Private, or Unlisted for the search pages
+TODO - Create a Volunteer Opportunity that describes the tasks (time, date donation or financial based) including any sign-up requirements. Mark the Tasks Public, Private, or Unlisted for the search pages.
+
 
 ### Update Training Details 
 TODO - Record any health and safety briefings, test scores and attendance for specific training events. So that people with certain scores can become super users or have Volunteer on certain Tasks. 
