@@ -20,7 +20,7 @@ TODO
 
 ### Register User Page
 
-TODO
+TODO - A Volunteer can create a system profile by filling out the form on this page so they offer their services, skills and times to the organisation. 
 
 ### User Profile
 
