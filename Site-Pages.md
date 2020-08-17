@@ -44,8 +44,7 @@ TODO - Update the user profile so any changes (email or address) can be communic
 TODO
 
 ### Create Opportunity Page
-
-TODO - Create a Volunteer Opportunity that describes the tasks (time, date donation or financial based) including any sign-up requirements. Mark the Tasks Public, Private, or Unlisted for the search pages.
+TODO - Create a Volunteer Opportunity that describes the tasks (time, date donation or financial based) including any sign-up requirements. Mark the Tasks Public, Private, or Unlisted for the search pages. Choosing which questions need to be asked of the Volunteer. Draw upon current or existing tasks as a template.  
 
 
 ### Update Training Details 
@@ -59,3 +58,4 @@ TODO
 - Report on types of tasks are offered
 - Determine how many Volunteers are currently available, registered or are withdrawn
 - Create a report such as t-shirt sizes so that they can be ordered or shoe size so waders for river clean ups can be brought to the event
+- Identify super Volunteers 
