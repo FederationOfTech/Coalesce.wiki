@@ -7,7 +7,9 @@
 
 ## Volunteer
 
-* Opportunities interested in through skills password
+* Opportunities interested in 
+* Skills
+* Organisation that the Volunteer may work for if relevant
 
 ## Organizer
 
@@ -20,9 +22,17 @@
 * Title
 * Description
 * Organizer
+* Relevant Links (Organiser or blog etc)
 * Location
 * Donation to pay someone to complete the task
-* sign-up requirements such a background checks
+* background checks requirements
+* Image of opportunity to make it stand out
+* Clothing requirements (T-shirt size or Waders for clean up) 
+
+# Opportunities Feedback
+* Feedback Text
+* Images
+* Mark complete 
 
 # Training
 
