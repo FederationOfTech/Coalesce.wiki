@@ -1,6 +1,6 @@
 **Welcome to the Coalesce wiki!**
 
-The Mission - An economically sustainable SaaS product that allows organisations to efficiently recruit and manage information on their volunteers.  
+The Mission is to create an economically sustainable SaaS product that allows organisations to efficiently recruit and then manage volunteers who make a massive difference to the output of the the charity or NGO.  
  
 Our Values
 Love – ensure that all the volunteers and users of the platform feel valued for their hard work 
@@ -14,4 +14,8 @@ Product Goals
 * Lower the time spent on managing data on volunteers. 
 * Improve operational scalability by engaging larger numbers of volunteers  
  
+We are currently planning the software requirements and you can see this in the Pages, API and Data Types section of this Wikki. 
+
+Follow this project for more on contributing, deploying and forthcoming events for the project. 
+
 
