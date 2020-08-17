@@ -20,6 +20,7 @@
 * Title
 * Description
 * Organizer
+* Location
 
 # Training
 
