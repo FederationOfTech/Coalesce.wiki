@@ -11,7 +11,10 @@ This section documents the two user types, the data types and associated API.
 
 * Opportunities interested in 
 * Skills
-* Organisation that the Volunteer may work for if relevant
+* Organisation where the Volunteer works 
+* Background check date 
+* Background check document
+ 
 
 ## Organizer
 
