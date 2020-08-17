@@ -7,3 +7,5 @@ This section documents features or non functional requirements (which doesn't fi
 * Use a 3rd party system to verify the volunteers back ground  
 * Send automated text reminder about an upcoming task 	
 * Send automated text reminder about completing of a task 
+* Each page has a readable page name 
+* Each page has META data for search engines 
