@@ -1,18 +1,23 @@
-# Opportunity Pages
+# Opportunity and Training Pages
 
 ### Search Opportunities
 
-TODO - Use a search box so that a Task based on time (via a calendar) or location (via a map) in order to volunteer
+TODO - Use a search box to see all Public Task's based on time (via a calendar) or location (via a map) in order to volunteer
 
 ### Opportunity Detail Page
 
 TODO
 
-### Create Opportunity Page
+### Search training
 
-TODO - Create a Volunteer Opportunity that describes the tasks (time, date donation or financial based) including any sign-up requirements.
+TODO - Use a search box so that the volunteer can attend or complete online training 
 
-### Interested Volunteers for $Opporunity
+### Training Detail Page
+
+TODO - search training details
+
+
+### Interested Volunteers for Opportunity
 
 ### Complete the Task
 TODO - The Volunteer can mark the tasks and upload any feedback and images that they own the copywrite to share with the organisation 
@@ -33,7 +38,13 @@ TODO
 
 TODO - Update the user profile so any changes (email or address) can be communicated to the NG0
 
-# Update Training Details 
+# Manage and Reporting by NGO
+
+### Create Opportunity Page
+
+TODO - Create a Volunteer Opportunity that describes the tasks (time, date donation or financial based) including any sign-up requirements. Mark the Tasks Public, Private, or Unlisted for the search pages
+
+### Update Training Details 
 TODO - Record any health and safety briefings, test scores and attendance for specific training events. So that people with certain scores can become super users or have Volunteer on certain Tasks. 
 
 ### Reporting Dashboard
