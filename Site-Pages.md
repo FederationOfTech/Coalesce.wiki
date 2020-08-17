@@ -2,7 +2,7 @@
 
 ### Search Opportunities
 
-TODO - Find a Task based on time or location in order to volunteer
+TODO - Use a search box so that a Task based on time (via a calendar) or location (via a map) in order to volunteer
 
 ### Opportunity Detail Page
 
