@@ -31,7 +31,7 @@ This section documents the two user types, the data types and associated API.
 * Image of opportunity to make it stand out
 * Clothing requirements (T-shirt size or Waders for clean up) 
 * The Tasks is Public, Private, or Unlisted
-
+* Training requirements if the Volunteer can sign up without getting the training
 
 # Opportunities Feedback
 * Feedback Text
