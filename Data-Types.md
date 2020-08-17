@@ -1,3 +1,5 @@
+This section documents the two user types, the data types and associated API. 
+
 # User Types
 
 * Username
