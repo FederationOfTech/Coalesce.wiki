@@ -33,9 +33,10 @@ TODO
 
 TODO - Update the user profile so any changes (email or address) can be communicated to the NG0
 
-# Manage and Report
+# Update Training Details 
+TODO - Record any health and safety briefings, test scores and attendance for specific training events. So that people with certain scores can become super users or have Volunteer on certain Tasks. 
 
-### Reporting or Dashboard
+### Reporting Dashboard
 TODO
 - A schedule of tasks over a set time period so we know when tasks are happening and which Volunteers are involved
 - Create a report on which Tasks have yet to be filled 
