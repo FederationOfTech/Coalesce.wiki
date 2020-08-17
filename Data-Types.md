@@ -28,12 +28,23 @@
 * background checks requirements
 * Image of opportunity to make it stand out
 * Clothing requirements (T-shirt size or Waders for clean up) 
+* The Tasks is Public, Private, or Unlisted
+
 
 # Opportunities Feedback
 * Feedback Text
 * Images
 * Mark complete 
 
-# Training
+# Training Details
+* Date of Training
+* Link to Online Training Course
+* Name of Training 
 
-TODO
+# Training Attended
+* Training Detail Reference 
+* Volunteer Reference
+* Scores  
+* Attendance
+
+
