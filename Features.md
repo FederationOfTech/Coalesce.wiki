@@ -9,3 +9,11 @@ This section documents features or non functional requirements (which doesn't fi
 * Send automated text reminder about completing of a task 
 * Each page has a readable page name 
 * Each page has META data for search engines 
+* Integrate to Social Media including (Facebook, Twitter, ical, messenger, outlook)
+* Integrate to websites builders (such as Square Space and Wordpress) so the Organizer's website UX is seamless with Volunteering
+* Integrate to Donation website so that the Volunteers can become funders 
+* For SaaS service provide a subscription service
+* Archive or Delete Volunteer data to comply with GDPR requirements
+* Manage when to get an automated reminder email to Volunteer  
+
+
