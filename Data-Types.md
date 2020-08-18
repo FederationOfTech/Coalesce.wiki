@@ -14,7 +14,7 @@ This section documents the two user types, the data types and associated API.
 * Organisation where the Volunteer works 
 * Background check date 
 * Background check document
- 
+* Any Organizer added notes 
 
 ## Organizer
 
