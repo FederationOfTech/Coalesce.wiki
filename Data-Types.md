@@ -9,7 +9,7 @@ This section documents the two user types, the data types and associated API.
 
 ## Volunteer
 
-* Opportunities interested in 
+* The list of Opportunities they have indicated interest 
 * Skills
 * Organisation where the Volunteer works 
 * Background check date 
@@ -52,4 +52,5 @@ This section documents the two user types, the data types and associated API.
 * Scores  
 * Attendance
 
-
+#API
+Each data type above has an associated CRUD based. 
