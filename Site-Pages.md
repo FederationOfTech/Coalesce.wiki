@@ -13,7 +13,7 @@ TODO - A Volunteer can view the details of the opportunity and request to comple
 TODO - Use a search box so that the volunteer can attend or complete online training 
 
 ### Training Detail Page
-TODO - search training details
+TODO - View, sign up or complete training 
 
 ### Completed Tasks Page
 TODO - As a Volunteer check out completed tasks and how it enhances their CV or Linkedin Profile. This allows the Volunteer to communicate their impact of volunteering. Volunteers are able to share this page as a reward. Volunteers see a summary of any rewards they have been given by the Organizer. 
@@ -46,7 +46,7 @@ TODO -
 # Manage and Reporting by NGO
 
 ### Match Volunteer with an Opportunity
-TODO - The page recommends a Volunteer for Task to help the organiser to match tasks. The Organizer can see who has requested to Volunteer for a role this acts as a waitlist.
+TODO - The page recommends a Volunteers to complete particular Task. The Organizer can see who has requested to Volunteer for a role this acts as a waitlist. The Organizer is able match the tasks and confirm that that the Volunteer has completed the task. 
 
 ### Create Opportunity Page
 TODO - Create a Volunteer Opportunity that describes the tasks (time, date donation or financial based) including any sign-up requirements. Mark the Tasks Public, Unlisted for the search pages. Choosing which questions need to be asked of the Volunteer. Draw upon current or existing tasks as a template.  
