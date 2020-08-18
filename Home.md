@@ -1,8 +1,10 @@
 **Welcome to the Coalesce wiki!**
 
-The Mission is to create an economically sustainable SaaS product that allows organisations to efficiently recruit and then manage volunteers who make a massive difference to the output of the the charity or NGO.  
- 
-Our Values
+Our Mission is to create an economically sustainable SaaS product that allows organisations to efficiently recruit and then manage volunteers who make a massive difference to the output of the the charity or NGO.  
+
+We focus on [two users the Volunteer and the Organiser](https://github.com/FederationOfTech/Coalesce/wiki/Data-Types) (who is creating the task).      
+
+The [Federation of Humanitarian Technologist ](https://www.federationof.tech/) have distinct values and we want it to peculate this project as follows;
 Love – ensure that all the volunteers and users of the platform feel valued for their hard work 
 Unity – bringing together a community to have the deliver on the same purpose  
 Bravery – to support organisations that challenge inequality  
@@ -14,7 +16,7 @@ Product Goals
 * Lower the time spent on managing data on volunteers. 
 * Improve operational scalability by engaging larger numbers of volunteers  
  
-We are currently planning the software requirements and you can see this in the Pages, API and Data Types section of this Wikki. 
+We are currently planning the software requirements and you can see this in the [Site Pages](https://github.com/FederationOfTech/Coalesce/wiki/Site-Pages), and Data Types section of this Wikki. 
 
 Follow this project for more on contributing, deploying and forthcoming events for the project. 
 
