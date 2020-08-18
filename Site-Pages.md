@@ -3,11 +3,11 @@ Here we are documenting the site pages which needs to render on a desktop and mo
 # Opportunity and Training Pages
 
 ### Search Opportunities
-TODO - A Volunteer can use a search box to see all Public Task's based on time (via a calendar) or location (via a map) in order to volunteer
+TODO - A Volunteer can use a search box to see all Task's marked public based on time (via a calendar) or location (via a map) in order to volunteer
 TODO - Send the Opportunity to a friend
 
 ### Opportunity Detail Page
-TODO - A Volunteer can view the details of the opportunity and request to Volunteer for the task which acts as a waitlist
+TODO - A Volunteer can view the details of the opportunity and request to complete the task which acts as a waitlist
 
 ### Search training
 TODO - Use a search box so that the volunteer can attend or complete online training 
