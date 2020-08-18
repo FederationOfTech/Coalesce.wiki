@@ -1,10 +1,13 @@
+Here we are documenting the site pages which needs to render on a desktop and mobile. Out design goal to ensure the site is intuitive to use.   
+ 
 # Opportunity and Training Pages
 
 ### Search Opportunities
-TODO - Use a search box to see all Public Task's based on time (via a calendar) or location (via a map) in order to volunteer
+TODO - A Volunteer can use a search box to see all Public Task's based on time (via a calendar) or location (via a map) in order to volunteer
+TODO - Send the Opportunity to a friend
 
 ### Opportunity Detail Page
-TODO
+TODO - A Volunteer can view the details of the opportunity and request to Volunteer for the task which acts as a waitlist
 
 ### Search training
 TODO - Use a search box so that the volunteer can attend or complete online training 
@@ -26,7 +29,6 @@ TODO
 # User Pages
 
 ### Register User Page
-
 TODO - A Volunteer can create a system profile by filling out the form on this page so they offer their services, skills and times to the organisation. 
 
 ### User Profile
@@ -37,19 +39,27 @@ TODO
 
 TODO - Update the user profile so any changes (email or address) can be communicated to the NG0
 
+### User Profile Password Reset
+
+TODO - 
+
 # Manage and Reporting by NGO
 
 ### Match Volunteer with an Opportunity
-TODO - The page recommends a Volunteer for Task to help the organiser to match tasks. 
+TODO - The page recommends a Volunteer for Task to help the organiser to match tasks. The Organizer can see who has requested to Volunteer for a role this acts as a waitlist.
 
 ### Create Opportunity Page
 TODO - Create a Volunteer Opportunity that describes the tasks (time, date donation or financial based) including any sign-up requirements. Mark the Tasks Public, Unlisted for the search pages. Choosing which questions need to be asked of the Volunteer. Draw upon current or existing tasks as a template.  
 
 ### Update Opportunity Page
-TODO Mark Task Public or Unlisted. Edit the other details. 
+TODO Mark Task Public or Unlisted. 
+TODO Mark the Tasks complete manually (or check in a Volunteer to an event) 
+TODO And edit the other details. 
 
 ### Update Volunteer Page
 TODO Update a Volunteer with any Background check date and Background check document
+TODO Update the Volunteer profiles with private notes so that feedback from shifts and training can be shared
+TODO Archive a Volunteer (including GDPR requirements) 
 
 ### Update Training Details 
 TODO - Record any health and safety briefings, test scores and attendance for specific training events. So that people with certain scores can become super users or have Volunteer on certain Tasks. 
@@ -58,8 +68,11 @@ TODO - Record any health and safety briefings, test scores and attendance for sp
 TODO
 - A schedule of tasks over a set time period so we know when tasks are happening and which Volunteers are involved
 - Create a report on which Tasks have yet to be filled 
-- Create an Impact report on hours volunteered, how many tasks were completed and organisations (areas) supported and get some quotes or responses after they have volunteered.  
+- Create an Impact report on hours volunteered, how many tasks were completed and organisations (areas) supported and get some quotes or responses after they have volunteered.  Explaining the activities with which volunteers help, quantify their contribution in terms of hours or paid staff equivalents, and may present an indicative value of their contribution in line with UK government Charity reporting requirements 
 - Report on types of tasks are offered
 - Determine how many Volunteers are currently available, registered or are withdrawn
 - Create a report such as t-shirt sizes so that they can be ordered or shoe size so waders for river clean ups can be brought to the event
 - Identify super Volunteers 
+
+### Thank Volunteers 
+TODO - Give rewards, thanks and likes to the Volunteer  
