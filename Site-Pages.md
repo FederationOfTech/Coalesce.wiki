@@ -16,7 +16,7 @@ TODO - Use a search box so that the volunteer can attend or complete online trai
 TODO - search training details
 
 ### Completed Tasks Page
-TODO - As a Volunteer check out completed tasks and how it enhances their CV or Linkedin Profile so the Volunteer can communicate their impact of volunteering.
+TODO - As a Volunteer check out completed tasks and how it enhances their CV or Linkedin Profile. This allows the Volunteer to communicate their impact of volunteering. Volunteers are able to share this page as a reward. Volunteers see a summary of any rewards they have been given by the Organizer. 
 
 
 ### Interested Volunteers for Opportunity
