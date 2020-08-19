@@ -17,25 +17,20 @@ TODO - While viewing the opportunity the Volunteer can apply to complete the tas
 TODO - Use a search box so that the volunteer can attend or complete online training 
 TODO - View, sign up or complete training 
 
-### Completed Tasks Page
-TODO - As a Volunteer check out completed tasks and how it enhances their CV or Linkedin Profile. This allows the Volunteer to communicate their impact of volunteering. Volunteers are able to share this page as a reward. Volunteers see a summary of any rewards they have been given by the Organizer. 
-
-
-### Interested Volunteers for Opportunity
-
 ### Complete the Task
 TODO - The Volunteer can mark the tasks and upload any feedback and images that they own the copywrite to share with the organisation 
-
-TODO
 
 # User Pages
 
 ### Register User Page
 TODO - A Volunteer can create a system profile by filling out the form on this page so they offer their services, skills and times to the organisation. 
 
-### User Profile
-
+### Volunteer Profile
 TODO
+TODO - As a Volunteer see completed tasks and how to enhances their CV or Linkedin Profile. 
+TODO - Volunteers are able to share this page as a reward. 
+TODO - Volunteers see a summary of any rewards they have been given by the Organizer. 
+
 
 ### User Profile Edit
 
