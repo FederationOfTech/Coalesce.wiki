@@ -45,20 +45,14 @@ TODO -
 ### Match Volunteer with an Opportunity
 TODO - The page recommends a Volunteers to complete particular Task. The Organizer can see who has requested to Volunteer for a role this acts as a waitlist. The Organizer is able match the tasks and confirm that that the Volunteer has completed the task. 
 
-### Create Opportunity Page
+### Create/Update Opportunity Volunteer Training Page
 TODO - Create a Volunteer Opportunity that describes the tasks (time, date donation or financial based) including any sign-up requirements. Mark the Tasks Public, Unlisted for the search pages. Choosing which questions need to be asked of the Volunteer. Draw upon current or existing tasks as a template.  
-
-### Update Opportunity Page
 TODO Mark Task Public or Unlisted. 
 TODO Mark the Tasks complete manually (or check in a Volunteer to an event) 
 TODO And edit the other details. 
-
-### Update Volunteer Page
 TODO Update a Volunteer with any Background check date and Background check document
 TODO Update the Volunteer profiles with private notes so that feedback from shifts and training can be shared
 TODO Archive a Volunteer (including GDPR requirements) 
-
-### Update Training Details 
 TODO - Record any health and safety briefings, test scores and attendance for specific training events. So that people with certain scores can become super users or have Volunteer on certain Tasks. 
 
 ### Reporting Dashboard
