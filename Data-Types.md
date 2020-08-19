@@ -52,5 +52,11 @@ This section documents the two user types, the data types and associated API.
 * Scores  
 * Attendance
 
-#API
+# API
 Each data type above has an associated CRUD based. 
+* USER
+* Volunteer
+* Organizer
+* Opportunities 
+* Training Details
+* Training Attended
