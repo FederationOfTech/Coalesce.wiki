@@ -71,11 +71,15 @@ TODO - Record any health and safety briefings, test scores and attendance for sp
 
 ### Reporting Dashboard
 TODO
-- A schedule of tasks over a set time period so we know when tasks are happening and which Volunteers are involved
-- Create a report on which Tasks have yet to be filled 
-- Create an Impact report on hours volunteered, how many tasks were completed and organisations (areas) supported and get some quotes or responses after they have volunteered.  This should help explain the activities with which volunteers help, quantify their contribution in terms of hours or paid staff equivalents so that it can be part of official charity reporting required by the UK government 
-- Report on what types of tasks are offered
+- Upcoming Tasks. A schedule of tasks over a set time period filtered by skills. 
+- Unfilled Tasks. A report on which Tasks have yet to be filled. 
+- Impact report. How many tasks were completed. For which organisations (areas). 
+- Impact report download - Creates a spreadsheet report to help explain the activities with which volunteers help, quantify their contribution in terms of hours or paid staff equivalents so that it can be part of official charity reporting required by the UK government  
+- Show some great quote and new pictures from recently completed tasks. 
 - Determine how many Volunteers are currently available, registered or are withdrawn
+
+TODO Reports 
+- Report on what types of tasks are offered
 - Create a report such as t-shirt sizes so that they can be ordered or shoe size so waders for river clean ups can be brought to the event
 - Identify super Volunteers 
 
