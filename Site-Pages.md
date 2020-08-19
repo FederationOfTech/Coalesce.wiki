@@ -7,7 +7,12 @@ TODO - A Volunteer can use a search box to see all Task's marked public based on
 TODO - Send the Opportunity to a friend
 
 ### Opportunity Detail Page
-TODO - A Volunteer can view the details of the opportunity and request to complete the task which acts as a waitlist
+TODO - A Volunteer can view the details of the opportunity. 
+TODO - If the Volunteer has applied the Volunteer the apply button is replaced with either 1) Application Pending 2) Accepted and Decline button.
+
+### Apply for the Opportunity Page
+TODO - While viewing the opportunity the Volunteer can apply to complete the task. This acts acts as a waiting list until the Organiser confirms
+
 
 ### Search training
 TODO - Use a search box so that the volunteer can attend or complete online training 
