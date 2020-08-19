@@ -13,11 +13,8 @@ TODO - If the Volunteer has applied the Volunteer the apply button is replaced w
 ### Apply for the Opportunity Page
 TODO - While viewing the opportunity the Volunteer can apply to complete the task. This acts acts as a waiting list until the Organiser confirms
 
-
-### Search training
+### Search, Apply and Complete training
 TODO - Use a search box so that the volunteer can attend or complete online training 
-
-### Training Detail Page
 TODO - View, sign up or complete training 
 
 ### Completed Tasks Page
