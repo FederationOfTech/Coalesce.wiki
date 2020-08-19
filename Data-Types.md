@@ -9,6 +9,7 @@ This section documents the two user types, the data types and associated API.
 
 ## Volunteer
 
+* Description
 * The list of Opportunities they have indicated interest 
 * Skills
 * Organisation where the Volunteer works 
