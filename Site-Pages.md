@@ -30,7 +30,7 @@ TODO
 TODO - As a Volunteer see completed tasks and how to enhances their CV or Linkedin Profile. 
 TODO - Volunteers are able to share this page as a reward. 
 TODO - Volunteers see a summary of any rewards they have been given by the Organizer. 
-
+TODO - The Volunteer can pick from drop down organisations that the Organiser has listed for their profile
 
 ### User Profile Edit
 
@@ -63,6 +63,7 @@ TODO
 - Impact report download - Creates a spreadsheet report to help explain the activities with which volunteers help, quantify their contribution in terms of hours or paid staff equivalents so that it can be part of official charity reporting required by the UK government  
 - Show some great quote and new pictures from recently completed tasks. 
 - Determine how many Volunteers are currently available, registered or are withdrawn
+- create a list of organisations that the Volunteer can pick from on a drop down menu on their profile 
 
 TODO Reports 
 - Report on what types of tasks are offered
