@@ -5,10 +5,10 @@ Our Mission is to create an economically sustainable SaaS product that allows or
 We focus on [two users the Volunteer and the Organiser](https://github.com/FederationOfTech/Coalesce/wiki/Data-Types) (who is creating the task).      
 
 The [Federation of Humanitarian Technologist ](https://www.federationof.tech/) have distinct values and we want it to peculate this project as follows;
-Love – ensure that all the volunteers and users of the platform feel valued for their hard work 
-Unity – bringing together a community to have the deliver on the same purpose  
-Bravery – to support organisations that challenge inequality  
-Agency – allowing all stakeholders to be self-managing 
+* Love – ensure that all the volunteers and users of the platform feel valued for their hard work 
+* Unity – bringing together a community to have the deliver on the same purpose  
+* Bravery – to support organisations that challenge inequality  
+* Agency – allowing all stakeholders to be self-managing 
 
  
 Product Goals
