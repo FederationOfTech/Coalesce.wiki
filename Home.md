@@ -18,6 +18,6 @@ Product Goals
  
 We are currently planning the software requirements and you can see this in the [Site Pages](https://github.com/FederationOfTech/Coalesce/wiki/Site-Pages), and Data Types section of this Wikki. 
 
-Follow this project for more on contributing, deploying and forthcoming events for the project. 
+Follow this project for more on contributing, deploying and forthcoming events for the project. Including a Hackathon planned for the end of Nov 2020. 
 
 
