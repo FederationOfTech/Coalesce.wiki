@@ -6,11 +6,6 @@ Here we are documenting the site pages which needs to render on a desktop and mo
 TODO - A Volunteer can use a search box to see all Task's marked public based on time (via a calendar) or location (via a map) in order to volunteer
 TODO - Send the Opportunity to a friend
 
-++
-<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FdgnH3O9pOnkqnG2gRnXIeK%2FCoalesce-Wireframes%3Fnode-id%3D76310%253A4&chrome=DOCUMENTATION" allowfullscreen></iframe>
-
-
-
 ### Opportunity Detail Page
 TODO - A Volunteer can view the details of the opportunity. 
 TODO - If the Volunteer has applied the Volunteer the apply button is replaced with either 1) Application Pending 2) Accepted and Decline button.
