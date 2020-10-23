@@ -3,34 +3,45 @@ Here we are documenting the site pages which needs to render on a desktop and mo
 # Opportunity and Training Pages
 
 ### Search Opportunities
-TODO - A Volunteer can use a search box to see all Task's marked public based on time (via a calendar) or location (via a map) in order to volunteer
-TODO - Send the Opportunity to a friend
+ 
+ - A Volunteer can use a search box to see all Task's marked public based on time (via a calendar) or location (via a map) in order to volunteer
+ - Send the Opportunity to a friend
+
+![](https://raw.githubusercontent.com/FederationOfTech/Coalesce/master/docs/images/Search.png)
 
 ### Opportunity Detail Page
-TODO - A Volunteer can view the details of the opportunity. 
-TODO - If the Volunteer has applied the Volunteer the apply button is replaced with either 1) Application Pending 2) Accepted and Decline button.
+ - A Volunteer can view the details of the opportunity. 
+ - If the Volunteer has applied the Volunteer the apply button is replaced with either 1) Application Pending 2) Accepted and Decline button.
+
+![](https://raw.githubusercontent.com/FederationOfTech/Coalesce/master/docs/images/Oppertunity.png)
 
 ### Apply for the Opportunity Page
-TODO - While viewing the opportunity the Volunteer can apply to complete the task. This acts acts as a waiting list until the Organiser confirms
+
+ - While viewing the opportunity the Volunteer can apply to complete the task. This acts as a waiting list until the Organiser confirms
+
+![](https://raw.githubusercontent.com/FederationOfTech/Coalesce/master/docs/images/Oppertunity%20Applied.png)
 
 ### Search, Apply and Complete training
-TODO - Use a search box so that the volunteer can attend or complete online training 
-TODO - View, sign up or complete training 
+ - Use a search box so that the volunteer can attend or complete online training 
+ - View, sign up or complete training 
 
 ### Complete the Task
-TODO - The Volunteer can mark the tasks and upload any feedback and images that they own the copywrite to share with the organisation 
+ - The Volunteer can mark the tasks and upload any feedback and images that they own the copywrite to share with the organisation 
 
 # User Pages
 
 ### Register User Page
-TODO - A Volunteer can create a system profile by filling out the form on this page so they offer their services, skills and times to the organisation. 
+
+ - A Volunteer can create a system profile by filling out the form on this page so they offer their services, skills and times to the organisation. 
 
 ### Volunteer Profile
-TODO
-TODO - As a Volunteer see completed tasks and how to enhances their CV or Linkedin Profile. 
-TODO - Volunteers are able to share this page as a reward. 
-TODO - Volunteers see a summary of any rewards they have been given by the Organizer. 
-TODO - The Volunteer can pick from drop down organisations that the Organiser has listed for their profile
+
+ - As a Volunteer see completed tasks and how to enhances their CV or Linkedin Profile. 
+ - Volunteers are able to share this page as a reward. 
+ - Volunteers see a summary of any rewards they have been given by the Organizer. 
+ - The Volunteer can pick from drop down organisations that the Organiser has listed for their profile
+
+![](https://raw.githubusercontent.com/FederationOfTech/Coalesce/master/docs/images/Volunteer%20Profile.png)
 
 ### User Profile Edit
 
