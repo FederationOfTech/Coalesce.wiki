@@ -1,7 +1,7 @@
-# # [Join our Hackathon 26th and 27th Nov](https://www.federationof.tech/humanitarian-software)
+# [Join our Hackathon 26th and 27th Nov](https://www.federationof.tech/humanitarian-software)
 
 
-**Welcome to the Coalesce wiki!**
+## Welcome to the Coalesce wiki!
 
 Our Mission is to create an economically sustainable SaaS product that allows organisations to efficiently recruit and then manage volunteers who make a massive difference to the output of the the charity or NGO.  
 
