@@ -76,6 +76,8 @@ TODO
 - Determine how many Volunteers are currently available, registered or are withdrawn
 - create a list of organisations that the Volunteer can pick from on a drop down menu on their profile 
 
+![](https://raw.githubusercontent.com/FederationOfTech/Coalesce/master/docs/images/Dashboard.png)
+
 TODO Reports 
 - Report on what types of tasks are offered
 - Create a report such as t-shirt sizes so that they can be ordered or shoe size so waders for river clean ups can be brought to the event
