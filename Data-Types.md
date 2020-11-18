@@ -27,15 +27,15 @@ This section documents the two user types, the data types and associated API.
 * Skills required
 * Title
 * Description
-* Organizer
-* Relevant Links (Organiser or blog etc)
+* Organizer (see organizer)
 * Location
-* Donation to pay someone to complete the task
+* Personnel needed
+* Commitment type (one time, recurring, etc)
 * background checks requirements
 * Image of opportunity to make it stand out
 * Clothing requirements (T-shirt size or Waders for clean up) 
 * The Tasks is Public, Private, or Unlisted
-* Training requirements if the Volunteer can sign up without getting the training
+* Training requirements (see training)
 
 # Opportunities Feedback
 * Feedback Text
