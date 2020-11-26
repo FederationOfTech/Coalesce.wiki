@@ -1,5 +1,3 @@
-# Notes made by UI/UX Design Team involving the various pain points that are faced, and the customer/volunteer journey across the website.
-
 ## Problem: There is currently no streamlined process for communication between NGO (Camden Giving), volunteers and charities.
     
 ### Volunteer - What do they want to do? 
