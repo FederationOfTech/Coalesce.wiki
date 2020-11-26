@@ -1,5 +1,5 @@
 ### Problem: 
-    ## There is currently no streamlined process for communication between NGO (Camden Giving), volunteers and charities.
+    - There is currently no streamlined process for communication between NGO (Camden Giving), volunteers and charities.
     
 ### Volunteer - What do they want to do? 
 - Search and find volunteering opportunities that suit their preference 
@@ -40,9 +40,9 @@
 ## Journey
 1. Get involved 
 2. Showing opportunities for volunteering:
-- Listing opportunities with sort by distance and available
-- Highlighting available and unavailable, listing available first and then unavailable so volunteers can register their interest for those unavailable. 
-- Allowing volunteers to save opportunities listed
+   - Listing opportunities with sort by distance and available
+   - Highlighting available and unavailable, listing available first and then unavailable so volunteers can register their interest for those unavailable. 
+   - Allowing volunteers to save opportunities listed
 3. Opportunity Detail Page: Description, skills required, location and how many hours required. 
 4. Sign up/ log in: For sign up: Collecting info on where they are from? How they heard about them? 
 5. Apply 
