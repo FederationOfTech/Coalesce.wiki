@@ -5,7 +5,7 @@
 
 Our Mission is to create an economically sustainable SaaS product that allows organisations to efficiently recruit and then manage volunteers who make a massive difference to the output of the the charity or NGO.  
 
-We focus on [two users the Volunteer](https://github.com/FederationOfTech/Coalesce/wiki/Data-Types) and the [Organiser (who is creating the task)](https://github.com/FederationOfTech/Coalesce/wiki/Data-Types).      
+We focus on two users: [the Volunteer](https://github.com/FederationOfTech/Coalesce/wiki/Data-Types) and the [Organiser (who is creating the task)](https://github.com/FederationOfTech/Coalesce/wiki/Data-Types).      
 
 The [Federation of Humanitarian Technologist ](https://www.federationof.tech/) have distinct values and we want it to peculate through this project as follows;
 * Love – ensure that all the volunteers and users of the platform feel valued for their hard work 
