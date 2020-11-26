@@ -1,7 +1,7 @@
-Problem: 
-    There is currently no streamlined process for communication between NGO (Camden Giving), volunteers and charities.
+### Problem: 
+    ## There is currently no streamlined process for communication between NGO (Camden Giving), volunteers and charities.
     
-### Volunteer - ## What do they want to do? 
+### Volunteer - What do they want to do? 
 - Search and find volunteering opportunities that suit their preference 
 - Want to show their skills 
 - Proof of volunteering 
@@ -10,7 +10,7 @@ Problem:
 - Track applications when they apply
 - Search for charities and understand what they do 
 
-### Volunteer - ## Pain points
+### Volunteer - Pain points
 - Not updated on their applications 
 - The time is takes to apply (between applying and receiving a response)
 - Availability unclear (e.g. How many roles are there for a particular volunteer opportunity and is it (still) available?)
