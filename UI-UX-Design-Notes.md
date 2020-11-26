@@ -15,29 +15,29 @@ Problem:
 - The time is takes to apply (between applying and receiving a response)
 - Availability unclear (e.g. How many roles are there for a particular volunteer opportunity and is it (still) available?)
 
-Charities - What do they want to do?
+### Charities - What do they want to do?
 - Find a suitable volunteer 
 - Have some information about the volunteer (skills, why they are volunteering)
 - Check the volunteer has had all the necessary checks before starting the volunteering job
 
-Charities - Pain points
+### Charities - Pain points
 - The speed at which they get volunteers 
 - Sometimes they do not get volunteers
 - They want to see what other charities are doing and broaden their options 
 
-NGO - What do they want?
+### NGO - What do they want?
 - Report within a specific time frame of who have volunteered 
 - Feedback from volunteers and understanding their experience 
 - Record of charity and volunteer information 
 - Adding new charities 
 
-NGO - Pain Points 
+### NGO - Pain Points 
 - No streamlined progress
 - Currently no one record of information 
 - Currently we do not get feedback from volunteers on their experiences
 
-Journey
 
+## Journey
 1. Get involved 
 2. Showing opportunities for volunteering:
 - Listing opportunities with sort by distance and available
