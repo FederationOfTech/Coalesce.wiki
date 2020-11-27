@@ -1,4 +1,9 @@
 Problem: There is currently no streamlined process for communication between NGO (Camden Giving), volunteers and charities.
+ 
+Original Product Goals
+* Lower paid-staff time spent on recruiting   
+* Lower the time spent on managing data on volunteers. 
+* Improve operational scalability by engaging larger numbers of volunteers  
     
 ### Volunteer - What do they want to do? 
 - Search and find volunteering opportunities that suit their preference 
