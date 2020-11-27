@@ -1,4 +1,4 @@
-# [Join our Hackathon 26th and 27th Nov](https://www.federationof.tech/humanitarian-software)
+# THANK YOU for joining [our Hackathon Nov 2020](https://www.federationof.tech/humanitarian-software)
 
 
 ## Welcome to the Coalesce wiki!
