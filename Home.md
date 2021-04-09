@@ -24,7 +24,7 @@ Our software requirements are available at [Site Pages](https://github.com/Feder
 
 In Nov 2020 we hosted our first hackathon online to supported by Camden Giving and Pride in London. Both need a Volunteer Management Platform as their team has been overwhelmed by the brilliant community who want to volunteer during the pandemic. The software we are creating helps recruit and co-ordinate Volunteers as part of Camden Giving’s work with Urban Partners. Partnering with Just Eat Takeaway, we are thankful for all the support and development that the teams provided. [Watch our highlights video](https://youtu.be/a6PWHXAhLvU)
 
-### Follow this project to join our next Hackathon in March 2021.
+### Follow this project to join our next Hackathon in April 2021.
 
 Coalesce is a [Federation of Humanitarian Technologists](https://federationof.tech) member project. Our Mission is to bring together communities which create, evolve, adopt, use, and sustain humanitarian digital infrastructure. For more information on the work we do and how to work with us, please see our website. We have distinct values which we wish to peculate through this project as follows;
 
