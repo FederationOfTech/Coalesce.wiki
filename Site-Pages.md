@@ -9,18 +9,6 @@ Here we are documenting the site pages which needs to render on a desktop and mo
 
 ![](https://raw.githubusercontent.com/FederationOfTech/Coalesce/master/docs/images/Search.png)
 
-### Opportunity Detail Page
- - A Volunteer can view the details of the opportunity. 
- - If the Volunteer has applied the Volunteer the apply button is replaced with either 1) Application Pending 2) Accepted and Decline button.
-
-![](https://raw.githubusercontent.com/FederationOfTech/Coalesce/master/docs/images/Oppertunity.png)
-
-### Apply for the Opportunity Page
-
- - While viewing the opportunity the Volunteer can apply to complete the task. This acts as a waiting list until the Organiser confirms
-
-![](https://raw.githubusercontent.com/FederationOfTech/Coalesce/master/docs/images/Oppertunity%20Applied.png)
-
 ### Search, Apply and Complete training
  - Use a search box so that the volunteer can attend or complete online training 
  - View, sign up or complete training 
