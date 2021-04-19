@@ -2,12 +2,6 @@ Here we are documenting the site pages which needs to render on a desktop and mo
  
 # Opportunity and Training Pages
 
-### Search Opportunities
- 
- - A Volunteer can use a search box to see all Task's marked public based on time (via a calendar) or location (via a map) in order to volunteer
- - Send the Opportunity to a friend
-
-![](https://raw.githubusercontent.com/FederationOfTech/Coalesce/master/docs/images/Search.png)
 
 ### Search, Apply and Complete training
  - Use a search box so that the volunteer can attend or complete online training 
