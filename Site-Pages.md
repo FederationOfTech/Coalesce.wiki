@@ -2,7 +2,6 @@ Here we are documenting the site pages which needs to render on a desktop and mo
  
 # Opportunity and Training Pages
 
-
 ### Search, Apply and Complete training
  - Use a search box so that the volunteer can attend or complete online training 
  - View, sign up or complete training 
@@ -11,20 +10,6 @@ Here we are documenting the site pages which needs to render on a desktop and mo
  - The Volunteer can mark the tasks and upload any feedback and images that they own the copywrite to share with the organisation 
 
 # User Pages
-
-### Register User Page
-
- - A Volunteer can create a system profile by filling out the form on this page so they offer their services, skills and times to the organisation. 
-
-### Volunteer Profile
-
- - As a Volunteer see completed tasks and how to enhances their CV or Linkedin Profile. 
- - Volunteers are able to share this page as a reward. 
- - Volunteers see a summary of any rewards they have been given by the Organizer. 
- - The Volunteer can pick from drop down organisations that the Organiser has listed for their profile
-
-![](https://raw.githubusercontent.com/FederationOfTech/Coalesce/master/docs/images/Volunteer%20Profile.png)
-
 ### User Profile Edit
 
 TODO - Update the user profile so any changes (email or address) can be communicated to the NG0
