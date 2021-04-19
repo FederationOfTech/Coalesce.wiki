@@ -20,6 +20,12 @@ This section documents the two user types, the data types and associated API.
 ## Organizer
 
 * Opportunities organizing
+new * Organisation 
+
+## *new* Organizer
+
+* NGO or Charity 
+
 
 # Opportunities
 
