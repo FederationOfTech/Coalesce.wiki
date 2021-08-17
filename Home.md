@@ -5,7 +5,7 @@ Coalesce is a 100% open-source volunteer management platform.
 Its mission is to make recruiting, onboarding, and managing volunteers as easy as possible.
 For volunteers, it is made to make finding tasks where you can contribute incredibly simple, allowing you to focus on contributing to the cause that means the most to you.
 
-Organizations within the charitable sector invest a significant amount of time recruiting new volunteers and managing data on their existing volunteer base. These organizations often use email and spreadsheets to manage the process. We estimate that it takes 10 hours per volunteer to be recommended to a specific program for our friends at Camden Giving. 
+Charitable and mutual aid organisations invest a significant amount of time recruiting new volunteers and managing data on their existing volunteer base. These organizations often use email and spreadsheets to manage the process. We estimate that it takes 10 hours per volunteer to be recommended to a specific program for our friends at Camden Giving. 
 
 Some features you can expect from Coalesce are:
 
@@ -24,7 +24,7 @@ Our software requirements are available at [Site Pages](https://github.com/Feder
 
 In Nov 2020 we hosted our first hackathon online to supported by Camden Giving and Pride in London. Both need a Volunteer Management Platform as their team has been overwhelmed by the brilliant community who want to volunteer during the pandemic. The software we are creating helps recruit and co-ordinate Volunteers as part of Camden Giving’s work with Urban Partners. Partnering with Just Eat Takeaway, we are thankful for all the support and development that the teams provided. [Watch our highlights video](https://youtu.be/a6PWHXAhLvU)
 
-### Follow this project to join our next Hackathon in April 2021.
+### Follow this project to join our next Hackathon in October 2021.
 
 Coalesce is a [Federation of Humanitarian Technologists](https://federationof.tech) member project. Our Mission is to bring together communities which create, evolve, adopt, use, and sustain humanitarian digital infrastructure. For more information on the work we do and how to work with us, please see our website. We have distinct values which we wish to peculate through this project as follows;
 
